@@ -1,0 +1,4 @@
+NewsData - 15/12 17:14
+1 // Обновление 0.4.0 уже здесь! - Остров с пляжем, мост-шоссе, фонари street_light.glb и новые уровни. /// Update 0.4.0 is here! - Beach island, highway bridge, street_light.glb lamps and level progression.
+2 // Версия 0.5.0 уже в разработке! - Уже совсем скоро разработчики загрузят версию 0.5.0! Что вас ждёт? Вас ждёт ж/д дорога, обзор города на свободной карте и много чего ещё! /// Version 0.5.0 is already in development! - Very soon, the developers will be rolling out version 0.5.0! What’s in store for you? A railway, a view of the city on an open map, and much more!
+3 // Работа в прогрессе - Уже скоро разработчики закончят разработку полной версии игры! /// Work in progress - The developers will soon finish developing the full version of the game!
