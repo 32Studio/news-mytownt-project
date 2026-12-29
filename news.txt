@@ -2,6 +2,6 @@ NewsData - 29/12 14:13
 1 // Зимнее обновление 0.6.0! - Winter Update 0.6.0!
 /// Зимний Пасс на 15 уровней (500 ❄️), снег и снегопад, новое расположение ЖД и вокзала. - Winter Pass (15 levels, 500 ❄️), snow & snowfall, new railway & station position.
 2 // Игра всё ещё в разработке! - The game is still in development!
-/// Дата выхода неизвестна. Игра становится лучше с каждым днём! - Release date unknown. The game keeps getting better every day! | https://auralight-games.itch.io/mytown-project | Подробнее
+/// Дата выхода неизвестна. Игра становится лучше с каждым днём! Подробнее: https://auralight-games.itch.io/mytown-project - Release date unknown. The game keeps getting better every day! More details: https://auralight-games.itch.io/mytown-project
 3 // Настройка звуков и музыкы теперь доступны! - Sound and music customization is now available!
 /// Отдельные ползунки для саундтреков и звуковых эффектов в верхнем HUD сохраняются автоматически. - Separate sliders for background tracks and sound effects in the top HUD save automatically.
