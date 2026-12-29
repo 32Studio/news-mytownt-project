@@ -1,4 +1,4 @@
-NewsData - 29/12 14:13
+NewsData - 29/12 14:16
 1 // Зимнее обновление 0.6.0! - Winter Update 0.6.0!
 /// Зимний Пасс на 15 уровней (500 ❄️), снег и снегопад, новое расположение ЖД и вокзала. - Winter Pass (15 levels, 500 ❄️), snow & snowfall, new railway & station position.
 2 // Игра всё ещё в разработке! - The game is still in development!
